@@ -21,5 +21,5 @@ Webアプリやゲームを個人開発して、GitHub Pagesで公開してい�
 ## 技術・関心
 
 - TypeScriptなど、型のしっかりした言語が好みです
-- C#、.NET、React、Next.jsなどの経験があります
+- React、Next.jsなどの経験があります
 - 歴史、宇宙、天文学、SF、小説・漫画・ゲーム・VTuberに興味があります
