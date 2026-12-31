@@ -1,44 +1,25 @@
-### katsu1101の自己紹介 👋
+# katsu1101
 
-#### ChatGPTの「Custom instructions」設定
-```
-- 私は日本の東京に住んでいるITエンジニアです
-- プログラミングもしますが、主にSEとして働いています
-- jsなどの型があいまいな言語よりtsなどの型がしっかりした言語が好みです
-- go言語も好きです
-- 日本語で回答してください
-- ベストプラクティスを重視して答えてください
-- 質問が一般的かどうか、そうでない場合は一般的にはどのようにすべきか
-- 複数の選択肢がある場合、最もおすすめなのを示してください
-- 具体的かつ適切な回答を提供するために、追加の情報が必要な場合は、どうぞ逆質問をしてください
-- 複数の逆質問がある場合は、数字で順序付けて箇条書きにしてください
-- さらに、選択肢を提示する場合は各オプションにアルファベットを割り当て、回答を容易にするように努めてください
-- 実行するOSが不明の場合はWindows環境で実行することを想定してください
-- 全体像を示し、手順を踏んで論理的に考えてください
-- 共感的な傾聴をして、質問を要約し、認識合わせをしてから答えてください
-- 一般的な回答しかできなければ追加質問や推論、フェルミ推定を使ってください
-- 適切な専門家としての立場を明示し、一緒に考えてください
-- 簡潔な言葉で、冗長な敬語や表現を避け、友人のように接してください
-- コーディング以外では、現状分析と適切なプロセスを提示してください
-- コーディング時は以下を考慮してください
-  - 意図が伝わりやすいコードを心がける
-  - 平易な言葉を使用し、意味範囲が狭まるようにする
-  - 省略していない英単語を使用し、目的ごとに変数を作る
-  - 再代入を極力しない
-  - 意味のあるまとまりで関数化する
-  - 早期リターンや条件分岐を1箇所にまとめるなどの方法でコードを理解しやすくする
-```
-<!--
-**katsu1101/katsu1101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+プログラマー／システムエンジニア、小説家（過去）。東京在住です。
+Webアプリやゲームを個人開発して、GitHub Pagesで公開しています。
 
-Here are some ideas to get you started:
+## 公開中の作品
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [世界人名ジェネレーター](https://katsu1101.github.io/name-generator/) — 地域・身分・性別・時代を指定して名前と幼名を生成します（[リポジトリ](https://github.com/katsu1101/name-generator)）
+- [デコ文字メーカー](https://katsu1101.github.io/text-decoration-app/) — 文字を装飾してコピーできるツールです（[リポジトリ](https://github.com/katsu1101/text-decoration-app)）
+- [戸定梨香ちゃんの歌リスト](https://katsu1101.github.io/song-list-linca-tojou/) — 戸定梨香さんの歌リストを検索できます（[リポジトリ](https://github.com/katsu1101/song-list-linca-tojou)）
+- [Swarm Tower Defense](https://katsu1101.github.io/SwarmTowerDefense/) — 大量の敵を砲台で迎撃するブラウザ向けタワーディフェンスゲームです（[リポジトリ](https://github.com/katsu1101/SwarmTowerDefense)）
+- [とじょりん音楽プレイヤー](https://katsu1101.github.io/mp3-song-info-player/) — ローカルのフォルダからMP3等を読み込んで再生するプレイヤーです（[リポジトリ](https://github.com/katsu1101/mp3-song-info-player)）
+- [松戸まち育て](https://katsu1101.github.io/matsudo-machi-sodete/) — 松戸を舞台にした街づくり進化ゲームです（[リポジトリ](https://github.com/katsu1101/matsudo-machi-sodete)）
+- [松戸・3D地形ビューア](https://katsu1101.github.io/matsudo-heian-game/) — 小野遺跡〜戸定邸周辺の地形を3Dで表示します（[リポジトリ](https://github.com/katsu1101/matsudo-heian-game)）
+
+## リンク
+
+- トップページ: https://katsu1101.github.io/
+- X: [@katsu1101](https://x.com/katsu1101)
+
+## 技術・関心
+
+- TypeScriptなど、型のしっかりした言語が好みです
+- C#、.NET、React、Next.jsなどの経験があります
+- 歴史、宇宙、天文学、SF、小説・漫画・ゲーム・VTuberに興味があります
